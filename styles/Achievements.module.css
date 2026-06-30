@@ -1,0 +1,105 @@
+.achievements {
+  min-height: 100vh;
+  background: #04060c;
+  padding: 120px 8%;
+}
+
+.header {
+  max-width: 900px;
+  margin: 0 auto 56px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: #ff9a40;
+  letter-spacing: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.heading {
+  color: #fff;
+  font-size: 64px;
+  line-height: 1.05;
+}
+
+.heading span {
+  color: #ff8c32;
+}
+
+.timeline {
+  position: relative;
+  max-width: 960px;
+  margin: 0 auto;
+  display: grid;
+  gap: 24px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 18px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, rgba(255, 140, 50, 0.95), rgba(255, 140, 50, 0.05));
+}
+
+.card {
+  position: relative;
+  margin-left: 48px;
+  padding: 28px 30px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(20px);
+  transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #ff8c32;
+}
+
+.dot {
+  position: absolute;
+  left: -38px;
+  top: 30px;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #ff8c32;
+  box-shadow: 0 0 20px rgba(255, 140, 50, 0.5);
+}
+
+.card p {
+  color: #d9d9d9;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+@media (max-width: 760px) {
+  .achievements {
+    padding: 80px 24px;
+  }
+
+  .heading {
+    font-size: 42px;
+  }
+
+  .timeline::before {
+    left: 11px;
+  }
+
+  .card {
+    margin-left: 34px;
+    padding: 24px 20px;
+  }
+
+  .dot {
+    left: -26px;
+    top: 24px;
+  }
+}

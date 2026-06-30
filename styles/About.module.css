@@ -1,0 +1,170 @@
+.about{
+    min-height:100vh;
+    background:#05070d;
+    padding:120px 8%;
+    display:flex;
+    align-items:center;
+}
+
+.container{
+    width:100%;
+    max-width:1400px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:80px;
+    align-items:center;
+}
+
+.left{
+    display:flex;
+    flex-direction:column;
+}
+
+.eyebrow{
+    color:#ff8c32;
+    letter-spacing:5px;
+    font-size:13px;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.heading{
+    color:white;
+    font-size:70px;
+    line-height:1;
+    margin-bottom:35px;
+}
+
+.heading span{
+    color:#ff9a40;
+}
+
+.description{
+    color:#bdbdbd;
+    font-size:18px;
+    line-height:1.9;
+    margin-bottom:25px;
+}
+
+.button{
+    margin-top:20px;
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    padding:16px 34px;
+    border-radius:12px;
+    text-decoration:none;
+    background:linear-gradient(135deg,#ff8c32,#ffb347);
+    color:#111;
+    font-weight:700;
+    width:fit-content;
+    transition:.35s;
+}
+
+.button:hover{
+    transform:translateY(-4px);
+}
+
+.right{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.statCard{
+    background:rgba(255,255,255,.04);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:22px;
+    padding:35px;
+    transition:.4s;
+    backdrop-filter:blur(18px);
+}
+
+.statCard:hover{
+    border-color:#ff9a40;
+    transform:translateY(-8px);
+}
+
+.statCard h3{
+    color:#ff9a40;
+    font-size:52px;
+    margin-bottom:12px;
+}
+
+.statCard p{
+    color:#d7d7d7;
+    font-size:16px;
+}
+
+.skillCard{
+    grid-column:span 2;
+    display:flex;
+    gap:20px;
+    align-items:center;
+    background:rgba(255,255,255,.04);
+    border-radius:22px;
+    padding:25px;
+    border:1px solid rgba(255,255,255,.08);
+    transition:.35s;
+}
+
+.skillCard:hover{
+    transform:translateX(8px);
+    border-color:#ff9a40;
+}
+
+.skillCard svg{
+    color:#ff9a40;
+    font-size:42px;
+}
+
+.skillCard h4{
+    color:white;
+    font-size:22px;
+    margin-bottom:6px;
+}
+
+.skillCard p{
+    color:#bdbdbd;
+}
+
+@media(max-width:1000px){
+
+.container{
+grid-template-columns:1fr;
+}
+
+.heading{
+font-size:52px;
+}
+
+.right{
+grid-template-columns:1fr;
+}
+
+.skillCard{
+grid-column:span 1;
+}
+
+}
+
+@media(max-width:600px){
+
+.about{
+padding:80px 24px;
+}
+
+.heading{
+font-size:40px;
+}
+
+.description{
+font-size:16px;
+}
+
+.statCard h3{
+font-size:40px;
+}
+
+}
