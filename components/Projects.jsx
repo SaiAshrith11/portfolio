@@ -7,20 +7,6 @@ export default function Projects() {
   const projects = [
     {
       id: "01",
-      tag: "AI Automation",
-      title: "AI Customer Support Agent",
-      description:
-        "Intelligent customer support assistant handling interactions across multiple communication channels. Automates responses, routes customer queries intelligently, provides real-time AI-powered assistance, and improves customer experience through workflow automation.",
-      technologies: [
-        "Multi-channel Support",
-        "Smart Routing",
-        "Real-time AI",
-        "Automation"
-      ],
-      icon: <FaReact />
-    },
-    {
-      id: "02",
       tag: "NLP",
       title: "Hospitality Sentiment Agent",
       description:
@@ -34,7 +20,7 @@ export default function Projects() {
       icon: <FaMicrochip />
     },
     {
-      id: "03",
+      id: "02",
       tag: "AgriTech + AI + IoT",
       title: "AgroLink AI",
       description:
@@ -52,7 +38,7 @@ export default function Projects() {
       icon: <FaPython />
     },
     {
-      id: "04",
+      id: "03",
       tag: "AgriTech",
       title: "Smart Farm AI",
       description:
@@ -66,7 +52,7 @@ export default function Projects() {
       icon: <FaReact />
     },
     {
-      id: "05",
+      id: "04",
       tag: "IoT + Embedded Systems",
       title: "ElectroGuard",
       description:
